@@ -1,0 +1,5 @@
+{
+  "requestContext": { "http": { "method": "POST" } },
+  "body": "{\"op\":\"health\"}",
+  "isBase64Encoded": false
+}

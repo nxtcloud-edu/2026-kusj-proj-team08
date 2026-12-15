@@ -1,0 +1,10 @@
+{
+  "name": "makyu-baseball-lambda",
+  "version": "1.0.0",
+  "description": "한붓 마구 베이스볼 2인 대전 서버 (Lambda + RDS MySQL)",
+  "type": "module",
+  "main": "index.mjs",
+  "dependencies": {
+    "mysql2": "^3.11.0"
+  }
+}
